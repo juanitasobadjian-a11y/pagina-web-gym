@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PowerFit Gym</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f5f5;
+color:#333;
+}
+
+header{
+background:url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80") center/cover;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+position:relative;
+}
+
+header::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.6);
+}
+
+.hero{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+font-size:22px;
+margin:20px;
+}
+
+.btn{
+display:inline-block;
+background:#0d6efd;
+color:white;
+padding:15px 35px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#084298;
+transform:scale(1.05);
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#111;
+padding:15px;
+display:flex;
+justify-content:center;
+gap:35px;
+z-index:999;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+section{
+padding:70px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:35px;
+font-size:35px;
+color:#0d6efd;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+th{
+background:#0d6efd;
+color:white;
+padding:15px;
+}
+
+td{
+padding:15px;
+text-align:center;
+border-bottom:1px solid #ddd;
+}
+
+.planes{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.plan{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+text-align:center;
+}
+
+.plan h3{
+color:#0d6efd;
+}
+
+.precio{
+font-size:35px;
+margin:20px 0;
+font-weight:bold;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.galeria img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+form{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+max-width:700px;
+margin:auto;
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+background:#0d6efd;
+color:white;
+padding:15px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+width:100%;
+font-size:18px;
+}
+
+button:hover{
+background:#084298;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#entrenamientos">Entrenamientos</a>
+<a href="#horarios">Horarios</a>
+<a href="#planes">Planes</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+<header id="inicio">
+
+<div class="hero">
+
+<h1>PowerFit Gym</h1>
+
+<p>Transformá tu cuerpo. Superá tus límites.</p>
+
+<a class="btn" href="#contacto">Inscribite Ahora</a>
+
+</div>
+
+</header>
+
+<section id="nosotros">
+
+<h2>Sobre Nosotros</h2>
+
+<p style="text-align:center;font-size:18px;max-width:900px;margin:auto;">
+PowerFit Gym es un gimnasio moderno pensado para personas de todas las edades y niveles.
+Contamos con equipamiento de última generación, profesores capacitados y un ambiente motivador
+para ayudarte a alcanzar tus objetivos de salud, fuerza y bienestar.
+</p>
+
+</section>
+
+<section id="entrenamientos">
+
+<h2>Tipos de Entrenamiento</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>💪 Musculación</h3>
+<p>Entrenamientos con pesas y máquinas para ganar fuerza y masa muscular.</p>
+</div>
+
+<div class="card">
+<h3>🏃 Cardio</h3>
+<p>Cintas, bicicletas y elípticas para mejorar tu resistencia física.</p>
+</div>
+
+<div class="card">
+<h3>🤸 Funcional</h3>
+<p>Ejercicios dinámicos para trabajar todo el cuerpo.</p>
+</div>
+
+<div class="card">
+<h3>🚴 Spinning</h3>
+<p>Clases intensas sobre bicicletas fijas.</p>
+</div>
+
+<div class="card">
+<h3>🥊 Boxeo Fitness</h3>
+<p>Combinación de cardio y fuerza.</p>
+</div>
+
+<div class="card">
+<h3>🧘 Yoga</h3>
+<p>Flexibilidad, equilibrio y relajación.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="horarios">
+
+<h2>Horarios</h2>
+
+<table>
+
+<tr>
+<th>Actividad</th>
+<th>Horario</th>
+</tr>
+
+<tr>
+<td>Musculación</td>
+<td>06:00 - 22:00</td>
+</tr>
+
+<tr>
+<td>Funcional</td>
+<td>08:00 - 09:00</td>
+</tr>
+
+<tr>
+<td>Spinning</td>
+<td>18:00 - 19:00</td>
+</tr>
+
+<tr>
+<td>Yoga</td>
+<td>20:00 - 21:00</td>
+</tr>
+
+<tr>
+<td>Boxeo</td>
+<td>17:00 - 18:00</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="planes">
+
+<h2>Planes</h2>
+
+<div class="planes">
+
+<div class="plan">
+
+<h3>Básico</h3>
+
+<div class="precio">$990</div>
+
+<p>✔ Sala de musculación</p>
+
+</div>
+
+<div class="plan">
+
+<h3>Premium</h3>
+
+<div class="precio">$1590</div>
+
+<p>✔ Todas las clases</p>
+<p>✔ Rutina personalizada</p>
+<p>✔ Evaluación física</p>
+
+</div>
+
+<div class="plan">
+
+<h3>Familiar</h3>
+
+<div class="precio">$2690</div>
+
+<p>✔ Dos personas</p>
+<p>✔ Descuento especial</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Galería</h2>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80">
+
+<img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=700&q=80">
+
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=80">
+
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80">
+
+<img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=700&q=80">
+
+<img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?auto=format&fit=crop&w=700&q=80">
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2>Formulario de Inscripción</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre" required>
+
+<input type="text" placeholder="Apellido" required>
+
+<input type="email" placeholder="Correo electrónico" required>
+
+<input type="tel" placeholder="Teléfono">
+
+<select>
+
+<option>Plan Básico</option>
+<option>Plan Premium</option>
+<option>Plan Familiar</option>
+
+</select>
+
+<textarea rows="5" placeholder="Escribí tu mensaje"></textarea>
+
+<button>Enviar inscripción</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h3>PowerFit Gym</h3>
+
+<p>📍 Artigas, Uruguay</p>
+
+<p>📞 099 123 456</p>
+
+<p>✉ contacto@powerfitgym.com</p>
+
+<p>© 2026 PowerFit Gym - Todos los derechos reservados.</p>
+
+</footer>
+
+</body>
+</html>
